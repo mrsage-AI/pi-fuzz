@@ -1,6 +1,6 @@
 {
   "name": "pi-fuzz",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Fuzz out the screen during long pi sessions to rest your eyes. Any key unfuzzes.",
   "type": "module",
   "keywords": [
@@ -10,14 +10,14 @@
     "screensaver"
   ],
   "license": "MIT",
-  "author": "MrNeth",
+  "author": "mrsage-AI",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/MrNeth/pi-fuzz.git"
+    "url": "git+https://github.com/mrsage-AI/pi-fuzz.git"
   },
-  "homepage": "https://github.com/MrNeth/pi-fuzz#readme",
+  "homepage": "https://github.com/mrsage-AI/pi-fuzz#readme",
   "bugs": {
-    "url": "https://github.com/MrNeth/pi-fuzz/issues"
+    "url": "https://github.com/mrsage-AI/pi-fuzz/issues"
   },
   "files": [
     "extensions",
@@ -28,7 +28,7 @@
     "extensions": [
       "./extensions"
     ],
-    "image": "https://raw.githubusercontent.com/MrNeth/pi-fuzz/main/fuzz_working.png"
+    "image": "https://raw.githubusercontent.com/mrsage-AI/pi-fuzz/main/fuzz_working.png"
   },
   "peerDependencies": {
     "@earendil-works/pi-coding-agent": ">=0.84.0"

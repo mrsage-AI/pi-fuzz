@@ -4,7 +4,7 @@ Fuzz out the screen during long [pi](https://pi.dev) sessions to rest your eyes.
 
 | working | idle |
 |---|---|
-| ![working](https://raw.githubusercontent.com/MrNeth/pi-fuzz/main/fuzz_working.png) | ![idle](https://raw.githubusercontent.com/MrNeth/pi-fuzz/main/fuzz_idle.png) |
+| ![working](https://raw.githubusercontent.com/mrsage-AI/pi-fuzz/main/fuzz_working.png) | ![idle](https://raw.githubusercontent.com/mrsage-AI/pi-fuzz/main/fuzz_idle.png) |
 
 `/fuzz` covers the whole terminal with a low-contrast noise field and a small
 status panel. The agent keeps running underneath. Press any key to unfuzz.
